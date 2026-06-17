@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ghulam Mustafa — Full Stack Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Animated background -->
+  <div class="bg-canvas" id="bgCanvas"></div>
+  <div class="bg-gradient-orb orb-1"></div>
+  <div class="bg-gradient-orb orb-2"></div>
+  <div class="bg-gradient-orb orb-3"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">
+          <span class="logo-bracket-l">&lt;</span>
+          <span class="logo-name">GM</span>
+          <span class="logo-bracket-r">/&gt;</span>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">Ghulam Mustafa</span>
+          <span class="logo-subtitle">Web Developer</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta">
+        <span class="nav-cta-text">Let's Talk</span>
+        <span class="nav-cta-icon"><i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+
+    <!-- Decorative grid -->
+    <div class="hero-grid-deco"></div>
+
+    <!-- Left Content -->
+    <div class="hero-left">
+
+      <!-- Top intro -->
+      <div class="hero-intro" data-aos="fade-up" data-aos-delay="100">
+        <span class="intro-line">
+          <span class="intro-bar"></span>
+          Hello, my name is
+        </span>
+        <h2 class="intro-name">
+          <span class="name-word">Ghulam</span>
+          <span class="name-word name-accent">Mustafa</span>
+        </h2>
+      </div>
+
+      <!-- Animated role -->
+      <div class="role-wrapper" data-aos="fade-up" data-aos-delay="200">
+        <span class="role-label">I'm a</span>
+        <div class="role-tag-container">
+          <span class="role-tag" id="roleTag">Full Stack Web Developer</span>
+          <span class="role-cursor">|</span>
+        </div>
+      </div>
+
+      <!-- Main heading -->
+      <h1 class="hero-heading" data-aos="fade-up" data-aos-delay="300">
+        Crafting <span class="gradient-text">Modern</span> &amp; <span class="gradient-text">High-Performance</span>
+        <br/>
+        Websites That
+        <span class="heading-highlight">
+          Drive Real Results
+          <svg class="heading-underline" viewBox="0 0 300 12" fill="none">
+            <path d="M2 9C50 4 150 2 298 5" stroke="url(#u-gradient)" stroke-width="3" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="u-gradient" x1="0" y1="0" x2="300" y2="0">
+                <stop offset="0%" stop-color="#3B82F6"/>
+                <stop offset="100%" stop-color="#8B5CF6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+      </h1>
+
+      <!-- Description -->
+      <p class="hero-desc" data-aos="fade-up" data-aos-delay="400">
+        I'm a full stack developer who builds <strong>blazing-fast</strong>, <strong>pixel-perfect</strong> websites using <strong>Next.js, React, JavaScript</strong>, and <strong>WordPress</strong> — engineered for performance, conversions, and exceptional user experience.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-ctas" data-aos="fade-up" data-aos-delay="500">
+        <a href="#contact" class="btn btn-primary">
+          <span class="btn-bg"></span>
+          <span class="btn-content">
+            <span class="btn-icon-left"><i class="fas fa-paper-plane"></i></span>
+            <span class="btn-text">Hire Me Now</span>
+            <span class="btn-icon-right"><i class="fas fa-arrow-right"></i></span>
+          </span>
+        </a>
+        <a href="#projects" class="btn btn-outline">
+          <span class="btn-content">
+            <span class="btn-play">
+              <i class="fas fa-play"></i>
+            </span>
+            <span class="btn-text">View My Work</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Premium feature pills -->
+      <div class="trust-line" data-aos="fade-up" data-aos-delay="600">
+        <div class="trust-item">
+          <span class="trust-icon"><i class="fas fa-bolt"></i></span>
+          <span class="trust-text">Lightning Fast</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon"><i class="fas fa-mobile-screen"></i></span>
+          <span class="trust-text">Fully Responsive</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon"><i class="fas fa-palette"></i></span>
+          <span class="trust-text">Modern UI/UX</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon"><i class="fas fa-shield-halved"></i></span>
+          <span class="trust-text">SEO Optimized</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right: Image + floating tech -->
+    <div class="hero-right" data-aos="fade-left" data-aos-delay="300">
+
+      <!-- Glow blob -->
+      <div class="glow-blob"></div>
+
+      <!-- Glow rings -->
+      <div class="glow-ring ring-1">
+        <span class="ring-dot"></span>
+      </div>
+      <div class="glow-ring ring-2">
+        <span class="ring-dot"></span>
+      </div>
+      <div class="glow-ring ring-3"></div>
+
+      <!-- Image frame -->
+      <div class="image-wrapper">
+        <div class="image-frame">
+          <div class="image-border"></div>
+          <div class="image-glow"></div>
+          <img src="image/hero.png" alt="Ghulam Mustafa - Full Stack Web Developer" class="hero-img" />
+          <div class="image-overlay"></div>
+          <div class="image-grid-pattern"></div>
+        </div>
+
+        <!-- Floating Tech Icons -->
+        <div class="tech-icon icon-nextjs" title="Next.js">
+          <div class="tech-icon-inner">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js"/>
+          </div>
+          <div class="tech-icon-tooltip">
+            <span class="tech-name">Next.js</span>
+            <span class="tech-level">Expert</span>
+          </div>
+        </div>
+
+        <div class="tech-icon icon-react" title="React">
+          <div class="tech-icon-inner">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
+          </div>
+          <div class="tech-icon-tooltip">
+            <span class="tech-name">React</span>
+            <span class="tech-level">Expert</span>
+          </div>
+        </div>
+
+        <div class="tech-icon icon-wp" title="WordPress">
+          <div class="tech-icon-inner">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="WordPress"/>
+          </div>
+          <div class="tech-icon-tooltip">
+            <span class="tech-name">WordPress</span>
+            <span class="tech-level">Pro</span>
+          </div>
+        </div>
+
+        <div class="tech-icon icon-js" title="JavaScript">
+          <div class="tech-icon-inner">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
+          </div>
+          <div class="tech-icon-tooltip">
+            <span class="tech-name">JavaScript</span>
+            <span class="tech-level">Advanced</span>
+          </div>
+        </div>
+
+        <!-- Connecting lines SVG -->
+        <svg class="connect-lines" viewBox="0 0 500 600" fill="none" preserveAspectRatio="none">
+          <path d="M50,150 Q150,200 250,250" stroke="url(#line-grad)" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M450,100 Q350,200 250,250" stroke="url(#line-grad)" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M80,500 Q180,400 250,350" stroke="url(#line-grad)" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M450,450 Q350,400 250,350" stroke="url(#line-grad)" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/>
+          <defs>
+            <linearGradient id="line-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.6"/>
+              <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.2"/>
+            </linearGradient>
+          </defs>
+        </svg>
+
+      </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint">
+      <span class="scroll-text">Scroll Down</span>
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+
+<!-- ── Why Choose Me Section ── -->
+<section class="why-choose" id="about">
+
+  <div class="wc-bg-grid"></div>
+  <div class="wc-orb wc-orb-1"></div>
+  <div class="wc-orb wc-orb-2"></div>
+
+  <div class="wc-container">
+
+    <!-- Section Header -->
+    <div class="wc-header">
+      <div class="section-label">
+        <span class="label-dot"></span>
+        <span class="label-text">Why Choose Me</span>
+        <span class="label-dot"></span>
+      </div>
+      <h2 class="wc-heading">
+        Modern Development Focused on
+        <span class="gradient-text">Performance &amp; User Experience</span>
+      </h2>
+      <p class="wc-desc">
+        I build clean, scalable, and high-performance websites with modern technologies and professional UI/UX design.
+      </p>
+    </div>
+
+    <!-- Two-column layout: Image (Left) + Cards (Right) -->
+    <div class="wc-content">
+
+      <!-- ── LEFT: Premium Image Showcase ── -->
+      <div class="wc-image-side">
+
+        <!-- Soft ambient glow -->
+        <div class="wc-img-glow"></div>
+
+        <!-- Subtle rotating rings -->
+        <div class="wc-img-ring wc-img-ring-1"></div>
+        <div class="wc-img-ring wc-img-ring-2"></div>
+
+        <!-- Decorative corner brackets -->
+        <span class="wc-corner wc-corner-tl"></span>
+        <span class="wc-corner wc-corner-tr"></span>
+        <span class="wc-corner wc-corner-bl"></span>
+        <span class="wc-corner wc-corner-br"></span>
+
+        <!-- Image frame -->
+        <div class="wc-image-frame">
+          <div class="wc-image-border"></div>
+
+          <div class="wc-image-inner">
+
+            <!-- Premium status bar (replaces basic dots) -->
+            <div class="wc-status-bar">
+              <div class="wc-status-left">
+                <span class="wc-live-indicator">
+                  <span class="wc-live-pulse"></span>
+                  <span class="wc-live-text">LIVE</span>
+                </span>
+                <span class="wc-status-divider"></span>
+                <span class="wc-status-info">
+                  <i class="fas fa-code"></i>
+                  <span>Currently Coding</span>
+                </span>
+              </div>
+              <div class="wc-status-right">
+                <span class="wc-status-tag">v2.0</span>
+              </div>
+            </div>
+
+            <!-- Image -->
+            <div class="wc-image-holder">
+              <img src="image/chooseme.jpg" alt="Modern Web Development - Ghulam Mustafa" class="wc-image" />
+              <div class="wc-image-overlay"></div>
+              <div class="wc-image-shine"></div>
+            </div>
+
+            <!-- Bottom info strip on image -->
+            <div class="wc-info-strip">
+              <div class="wc-info-item">
+                <span class="wc-info-icon"><i class="fas fa-circle-check"></i></span>
+                <div class="wc-info-meta">
+                  <span class="wc-info-label">Quality Code</span>
+                  <span class="wc-info-value">Production-Ready</span>
+                </div>
+              </div>
+              <div class="wc-info-separator"></div>
+              <div class="wc-info-item">
+                <span class="wc-info-icon"><i class="fas fa-bolt"></i></span>
+                <div class="wc-info-meta">
+                  <span class="wc-info-label">Performance</span>
+                  <span class="wc-info-value">99+ Score</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Floating Experience Badge (top-right) -->
+        <div class="wc-exp-badge">
+          <div class="wc-exp-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <div class="wc-exp-content">
+            <span class="wc-exp-num">3+ Years</span>
+            <span class="wc-exp-label">Experience</span>
+          </div>
+        </div>
+
+        <!-- Floating Tech Stack Card (bottom-left) -->
+        <div class="wc-tech-card">
+          <div class="wc-tech-header">
+            <span class="wc-tech-dot"></span>
+            <span class="wc-tech-title">Tech Stack</span>
+          </div>
+          <div class="wc-tech-icons">
+            <div class="wc-tech-item" title="Next.js">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js"/>
+            </div>
+            <div class="wc-tech-item" title="React">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
+            </div>
+            <div class="wc-tech-item" title="JavaScript">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
+            </div>
+            <div class="wc-tech-item" title="WordPress">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="WordPress"/>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ── RIGHT: Feature Cards (vertical stack) ── -->
+      <div class="wc-cards-side">
+
+        <div class="wc-card">
+          <div class="wc-card-icon-wrap">
+            <div class="wc-card-icon">
+              <i class="fas fa-layer-group"></i>
+            </div>
+            <div class="wc-card-icon-glow"></div>
+          </div>
+          <div class="wc-card-body">
+            <div class="wc-card-head">
+              <h3 class="wc-card-title">Modern Stack</h3>
+              <span class="wc-card-number">01</span>
+            </div>
+            <p class="wc-card-text">Next.js, React, JavaScript &amp; WordPress — built with the latest standards.</p>
+          </div>
+          <div class="wc-card-bar"></div>
+        </div>
+
+        <div class="wc-card">
+          <div class="wc-card-icon-wrap">
+            <div class="wc-card-icon">
+              <i class="fas fa-wand-magic-sparkles"></i>
+            </div>
+            <div class="wc-card-icon-glow"></div>
+          </div>
+          <div class="wc-card-body">
+            <div class="wc-card-head">
+              <h3 class="wc-card-title">Clean UI / UX</h3>
+              <span class="wc-card-number">02</span>
+            </div>
+            <p class="wc-card-text">Professional interfaces focused on clarity, responsiveness &amp; smooth experience.</p>
+          </div>
+          <div class="wc-card-bar"></div>
+        </div>
+
+        <div class="wc-card">
+          <div class="wc-card-icon-wrap">
+            <div class="wc-card-icon">
+              <i class="fas fa-gauge-high"></i>
+            </div>
+            <div class="wc-card-icon-glow"></div>
+          </div>
+          <div class="wc-card-body">
+            <div class="wc-card-head">
+              <h3 class="wc-card-title">Optimized Performance</h3>
+              <span class="wc-card-number">03</span>
+            </div>
+            <p class="wc-card-text">Fast-loading websites designed for speed, accessibility &amp; better engagement.</p>
+          </div>
+          <div class="wc-card-bar"></div>
+        </div>
+
+        <div class="wc-card">
+          <div class="wc-card-icon-wrap">
+            <div class="wc-card-icon">
+              <i class="fas fa-cubes"></i>
+            </div>
+            <div class="wc-card-icon-glow"></div>
+          </div>
+          <div class="wc-card-body">
+            <div class="wc-card-head">
+              <h3 class="wc-card-title">Scalable Solutions</h3>
+              <span class="wc-card-number">04</span>
+            </div>
+            <p class="wc-card-text">Clean structure &amp; flexible architecture built for long-term growth.</p>
+          </div>
+          <div class="wc-card-bar"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Bottom CTA — placed BELOW the cards/grid as requested -->
+    <div class="wc-cta">
+      <div class="wc-cta-divider">
+        <span class="wc-cta-line"></span>
+        <span class="wc-cta-diamond"></span>
+        <span class="wc-cta-line"></span>
+      </div>
+      <p class="wc-cta-label">Let's Build Something <span class="gradient-text">Professional</span></p>
+      <p class="wc-cta-sub">Ready to elevate your digital presence? Let's turn your vision into reality.</p>
+      <a href="https://wa.me/923107258963" target="_blank" rel="noopener" class="btn btn-primary wc-cta-btn">
+        <span class="btn-bg"></span>
+        <span class="btn-content">
+          <span class="btn-icon-left"><i class="fas fa-rocket"></i></span>
+          <span class="btn-text">Start a Project</span>
+          <span class="btn-icon-right"><i class="fas fa-arrow-right"></i></span>
+        </span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROJECTS SECTION — Premium Showcase
+     ══════════════════════════════════════════ -->
+<section class="projects" id="projects">
+
+  <!-- Decorative backgrounds -->
+  <div class="pj-bg-grid"></div>
+  <div class="pj-orb pj-orb-1"></div>
+  <div class="pj-orb pj-orb-2"></div>
+  <div class="pj-orb pj-orb-3"></div>
+
+  <div class="pj-container">
+
+    <!-- Section Header -->
+    <div class="pj-header" data-aos="fade-up">
+      <div class="section-label">
+        <span class="label-dot"></span>
+        <span class="label-text">My Portfolio</span>
+        <span class="label-dot"></span>
+      </div>
+      <h2 class="pj-heading">
+        Featured <span class="gradient-text">Projects</span> That
+        <br/>
+        Deliver <span class="gradient-text">Real Results</span>
+      </h2>
+      <p class="pj-desc">
+        A curated showcase of premium digital products I've crafted — blending modern design,
+        powerful technology, and exceptional user experiences that drive business growth.
+      </p>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="pj-grid">
+
+      <!-- ─── Project 1: SPEEEX ─── -->
+      <article class="pj-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="pj-card-inner">
+
+          <!-- Image Side -->
+          <div class="pj-image-side">
+            <div class="pj-image-wrap">
+              <div class="pj-image-border"></div>
+              <div class="pj-image-holder">
+
+                <!-- Premium browser bar (no dots) -->
+                <div class="pj-browser-bar">
+                  <div class="pj-browser-url">
+                    <i class="fas fa-lock"></i>
+                    <span>speeex.com</span>
+                  </div>
+                  <div class="pj-browser-actions">
+                    <i class="fas fa-ellipsis-vertical"></i>
+                  </div>
+                </div>
+
+                <div class="pj-image-inner">
+                  <img src="image/project1.png" alt="SPEEEX Corporate Platform" class="pj-image" loading="lazy"/>
+
+                  <!-- Premium reveal layer -->
+                  <div class="pj-reveal">
+                    <div class="pj-reveal-content">
+                      <span class="pj-reveal-label">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        Live Project
+                      </span>
+                      <h4 class="pj-reveal-title">View this work in action</h4>
+                      <a href="https://www.speeex.com/" class="pj-reveal-btn" target="_blank" rel="noopener">
+                        <span>Live Preview</span>
+                        <i class="fas fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating tag -->
+              <div class="pj-float-tag">
+                <span class="pj-float-tag-dot"></span>
+                <span>Featured</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content Side -->
+          <div class="pj-content-side">
+            <div class="pj-number">/ 01</div>
+
+            <span class="pj-category">
+              <i class="fas fa-building"></i>
+              Enterprise Website Development
+            </span>
+
+            <h3 class="pj-title">SPEEEX Corporate Platform</h3>
+
+            <p class="pj-text">
+              Designed and developed a modern enterprise website focused on customer experience,
+              digital innovation, and brand credibility.
+            </p>
+
+            <!-- Tech Stack -->
+            <div class="pj-tech">
+              <span class="pj-tech-label">Built With</span>
+              <div class="pj-tech-pills">
+                <span class="pj-pill">React</span>
+                <span class="pj-pill">Next.js</span>
+                <span class="pj-pill">Tailwind CSS</span>
+                <span class="pj-pill">Framer Motion</span>
+                <span class="pj-pill">GSAP</span>
+              </div>
+            </div>
+
+            <!-- CTA -->
+            <a href="https://www.speeex.com/" class="pj-cta" target="_blank" rel="noopener">
+              <span class="pj-cta-text">Live Preview</span>
+              <span class="pj-cta-icon">
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ─── Project 2: PartnerSales ─── -->
+      <article class="pj-card pj-card-reverse" data-aos="fade-up" data-aos-delay="150">
+        <div class="pj-card-inner">
+
+          <div class="pj-image-side">
+            <div class="pj-image-wrap">
+              <div class="pj-image-border"></div>
+              <div class="pj-image-holder">
+
+                <div class="pj-browser-bar">
+                  <div class="pj-browser-url">
+                    <i class="fas fa-lock"></i>
+                    <span>partnersales.se</span>
+                  </div>
+                  <div class="pj-browser-actions">
+                    <i class="fas fa-ellipsis-vertical"></i>
+                  </div>
+                </div>
+
+                <div class="pj-image-inner">
+                  <img src="image/project2.png" alt="PartnerSales Growth Platform" class="pj-image" loading="lazy"/>
+
+                  <div class="pj-reveal">
+                    <div class="pj-reveal-content">
+                      <span class="pj-reveal-label">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        Live Project
+                      </span>
+                      <h4 class="pj-reveal-title">View this work in action</h4>
+                      <a href="https://partnersales.se/" class="pj-reveal-btn" target="_blank" rel="noopener">
+                        <span>Live Preview</span>
+                        <i class="fas fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pj-float-tag">
+                <span class="pj-float-tag-dot"></span>
+                <span>Live</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pj-content-side">
+            <div class="pj-number">/ 02</div>
+
+            <span class="pj-category">
+              <i class="fas fa-chart-line"></i>
+              Business Growth Platform
+            </span>
+
+            <h3 class="pj-title">PartnerSales Growth Platform</h3>
+
+            <p class="pj-text">
+              Designed and developed a modern business platform focused on sales growth,
+              strategic partnerships, and sustainable business expansion.
+            </p>
+
+            <div class="pj-highlights">
+              <span class="pj-highlight"><i class="fas fa-check"></i> Business Growth</span>
+              <span class="pj-highlight"><i class="fas fa-check"></i> Responsive Design</span>
+              <span class="pj-highlight"><i class="fas fa-check"></i> SEO Ready</span>
+            </div>
+
+            <div class="pj-tech">
+              <span class="pj-tech-label">Built With</span>
+              <div class="pj-tech-pills">
+                <span class="pj-pill">Next.js</span>
+                <span class="pj-pill">React</span>
+                <span class="pj-pill">Tailwind CSS</span>
+                <span class="pj-pill">Framer Motion</span>
+              </div>
+            </div>
+
+            <a href="https://partnersales.se/" class="pj-cta" target="_blank" rel="noopener">
+              <span class="pj-cta-text">Visit Website</span>
+              <span class="pj-cta-icon">
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ─── Project 3: AK Galleria ─── -->
+      <article class="pj-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="pj-card-inner">
+
+          <div class="pj-image-side">
+            <div class="pj-image-wrap">
+              <div class="pj-image-border"></div>
+              <div class="pj-image-holder">
+
+                <div class="pj-browser-bar">
+                  <div class="pj-browser-url">
+                    <i class="fas fa-lock"></i>
+                    <span>takearecess.com</span>
+                  </div>
+                  <div class="pj-browser-actions">
+                    <i class="fas fa-ellipsis-vertical"></i>
+                  </div>
+                </div>
+
+                <div class="pj-image-inner">
+                  <img src="image/project3.png" alt="AK Galleria Commerce Platform" class="pj-image" loading="lazy"/>
+
+                  <div class="pj-reveal">
+                    <div class="pj-reveal-content">
+                      <span class="pj-reveal-label">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        Live Project
+                      </span>
+                      <h4 class="pj-reveal-title">View this work in action</h4>
+                      <a href="https://akgalleria.com/" class="pj-reveal-btn" target="_blank" rel="noopener">
+                        <span>Live Preview</span>
+                        <i class="fas fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pj-float-tag">
+                <span class="pj-float-tag-dot"></span>
+                <span>E-Commerce</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pj-content-side">
+            <div class="pj-number">/ 03</div>
+
+            <span class="pj-category">
+              <i class="fas fa-bag-shopping"></i>
+              Fashion E-Commerce Platform
+            </span>
+
+            <h3 class="pj-title">AK Galleria Commerce Platform</h3>
+
+            <p class="pj-text">
+              Designed and developed a premium fashion e-commerce platform focused on seamless shopping,
+              product discovery, and modern customer experiences.
+            </p>
+
+            <div class="pj-highlights">
+              <span class="pj-highlight"><i class="fas fa-check"></i> Product Discovery</span>
+              <span class="pj-highlight"><i class="fas fa-check"></i> Responsive Design</span>
+              <span class="pj-highlight"><i class="fas fa-check"></i> Performance Optimized</span>
+            </div>
+
+            <div class="pj-tech">
+              <span class="pj-tech-label">Built With</span>
+              <div class="pj-tech-pills">
+                <span class="pj-pill">Next.js</span>
+                <span class="pj-pill">React</span>
+                <span class="pj-pill">Tailwind CSS</span>
+                <span class="pj-pill">TypeScript</span>
+              </div>
+            </div>
+
+            <a href="https://akgalleria.com/" class="pj-cta" target="_blank" rel="noopener">
+              <span class="pj-cta-text">Visit Website</span>
+              <span class="pj-cta-icon">
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ─── Project 4: TennisCoaches ─── -->
+      <article class="pj-card pj-card-reverse" data-aos="fade-up" data-aos-delay="250">
+        <div class="pj-card-inner">
+
+          <div class="pj-image-side">
+            <div class="pj-image-wrap">
+              <div class="pj-image-border"></div>
+              <div class="pj-image-holder">
+
+                <div class="pj-browser-bar">
+                  <div class="pj-browser-url">
+                    <i class="fas fa-lock"></i>
+                    <span>tenniscoaches.com</span>
+                  </div>
+                  <div class="pj-browser-actions">
+                    <i class="fas fa-ellipsis-vertical"></i>
+                  </div>
+                </div>
+
+                <div class="pj-image-inner">
+                  <img src="image/project4.png" alt="TennisCoaches Training Platform" class="pj-image" loading="lazy"/>
+
+                  <div class="pj-reveal">
+                    <div class="pj-reveal-content">
+                      <span class="pj-reveal-label">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        Live Project
+                      </span>
+                      <h4 class="pj-reveal-title">View this work in action</h4>
+                      <a href="https://tenniscoaches.com/" class="pj-reveal-btn" target="_blank" rel="noopener">
+                        <span>Live Preview</span>
+                        <i class="fas fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pj-float-tag">
+                <span class="pj-float-tag-dot"></span>
+                <span>Latest</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pj-content-side">
+            <div class="pj-number">/ 04</div>
+
+            <span class="pj-category">
+              <i class="fas fa-table-tennis-paddle-ball"></i>
+              Sports Coaching Platform
+            </span>
+
+            <h3 class="pj-title">TennisCoaches Training Platform</h3>
+
+            <p class="pj-text">
+              Designed and developed a modern coaching platform that connects players with certified tennis coaches
+              through a seamless booking experience.
+            </p>
+
+            <div class="pj-highlights">
+              <span class="pj-highlight"><i class="fas fa-check"></i> Coach Discovery</span>
+              <span class="pj-highlight"><i class="fas fa-check"></i> Responsive Design</span>
+              <span class="pj-highlight"><i class="fas fa-check"></i> Booking Experience</span>
+            </div>
+
+            <div class="pj-tech">
+              <span class="pj-tech-label">Built With</span>
+              <div class="pj-tech-pills">
+                <span class="pj-pill">Next.js</span>
+                <span class="pj-pill">React</span>
+                <span class="pj-pill">Tailwind CSS</span>
+                <span class="pj-pill">TypeScript</span>
+              </div>
+            </div>
+
+            <a href="https://tenniscoaches.com/" class="pj-cta" target="_blank" rel="noopener">
+              <span class="pj-cta-text">Visit Website</span>
+              <span class="pj-cta-icon">
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </span>
+            </a>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     FOOTER SECTION — Premium Agency Design
+     ══════════════════════════════════════════ -->
+<footer class="footer" id="contact">
+
+  <!-- Decorative backgrounds -->
+  <div class="ft-bg-grid"></div>
+  <div class="ft-orb ft-orb-1"></div>
+  <div class="ft-orb ft-orb-2"></div>
+  <div class="ft-orb ft-orb-3"></div>
+
+  <!-- Top wave divider -->
+  <div class="ft-wave-divider">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" fill="none">
+      <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" 
+            fill="url(#waveGrad)" opacity="0.4"/>
+      <defs>
+        <linearGradient id="waveGrad" x1="0" y1="0" x2="1440" y2="0">
+          <stop offset="0%" stop-color="#3B82F6"/>
+          <stop offset="50%" stop-color="#8B5CF6"/>
+          <stop offset="100%" stop-color="#06B6D4"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <div class="ft-container">
+
+    <!-- ═══ MEGA CTA BANNER ═══ -->
+    <div class="ft-cta-banner" data-aos="fade-up">
+      <div class="ft-cta-glow"></div>
+      <div class="ft-cta-particles">
+        <span class="ft-particle"></span>
+        <span class="ft-particle"></span>
+        <span class="ft-particle"></span>
+        <span class="ft-particle"></span>
+        <span class="ft-particle"></span>
+        <span class="ft-particle"></span>
+      </div>
+
+      <div class="ft-cta-content">
+        <div class="ft-cta-badge">
+          <span class="ft-cta-badge-dot"></span>
+          <span>Available for New Projects</span>
+        </div>
+        <h2 class="ft-cta-title">
+          Let's Build Something <span class="gradient-text">Extraordinary</span> Together
+        </h2>
+        <p class="ft-cta-text">
+          Have a project in mind? I'd love to hear about it. Let's turn your vision into a 
+          pixel-perfect, high-performance digital experience.
+        </p>
+        <div class="ft-cta-buttons">
+          <a href="https://wa.me/923107258963" target="_blank" rel="noopener" class="btn btn-primary ft-cta-btn">
+            <span class="btn-bg"></span>
+            <span class="btn-content">
+              <span class="btn-icon-left"><i class="fab fa-whatsapp"></i></span>
+              <span class="btn-text">Start a Conversation</span>
+              <span class="btn-icon-right"><i class="fas fa-arrow-right"></i></span>
+            </span>
+          </a>
+          <a href="https://wa.me/923107258963" target="_blank" rel="noopener" class="ft-cta-call">
+            <span class="ft-cta-call-icon">
+              <i class="fas fa-phone"></i>
+            </span>
+            <div class="ft-cta-call-text">
+              <span class="ft-cta-call-label">Schedule a call</span>
+              <span class="ft-cta-call-value">Book a free 30-min chat</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ MAIN FOOTER GRID ═══ -->
+    <div class="ft-main">
+
+      <!-- ─── Brand Column ─── -->
+      <div class="ft-col ft-col-brand" data-aos="fade-up">
+        <a href="#hero" class="ft-logo">
+          <div class="ft-logo-icon">
+            <span class="ft-logo-bracket">&lt;</span>
+            <span class="ft-logo-name">GM</span>
+            <span class="ft-logo-bracket">/&gt;</span>
+          </div>
+          <div class="ft-logo-text">
+            <span class="ft-logo-title">Ghulam Mustafa</span>
+            <span class="ft-logo-subtitle">Full Stack Developer</span>
+          </div>
+        </a>
+
+        <p class="ft-brand-desc">
+          Crafting blazing-fast, pixel-perfect websites with modern technologies. 
+          Specializing in Next.js, React & WordPress development for businesses worldwide.
+        </p>
+
+        <!-- Availability Status -->
+        <div class="ft-status">
+          <div class="ft-status-pulse">
+            <span class="ft-status-dot"></span>
+            <span class="ft-status-ring"></span>
+          </div>
+          <div class="ft-status-info">
+            <span class="ft-status-label">Currently Available</span>
+            <span class="ft-status-value">Open for Freelance Projects</span>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="ft-socials">
+          <span class="ft-socials-label">Follow Me</span>
+          <div class="ft-social-icons">
+            <a href="#" class="ft-social-link" aria-label="GitHub" data-tooltip="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="#" class="ft-social-link" aria-label="LinkedIn" data-tooltip="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="ft-social-link" aria-label="Twitter" data-tooltip="Twitter / X">
+              <i class="fab fa-x-twitter"></i>
+            </a>
+            <a href="#" class="ft-social-link" aria-label="Instagram" data-tooltip="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="ft-social-link" aria-label="Dribbble" data-tooltip="Dribbble">
+              <i class="fab fa-dribbble"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── Quick Links Column ─── -->
+      <div class="ft-col" data-aos="fade-up" data-aos-delay="100">
+        <h4 class="ft-col-title">
+          <span class="ft-title-bar"></span>
+          Quick Links
+        </h4>
+        <ul class="ft-links">
+          <li><a href="#hero"><i class="fas fa-chevron-right"></i><span>Home</span></a></li>
+          <li><a href="#about"><i class="fas fa-chevron-right"></i><span>About Me</span></a></li>
+          <li><a href="#projects"><i class="fas fa-chevron-right"></i><span>Projects</span></a></li>
+          <li><a href="#contact"><i class="fas fa-chevron-right"></i><span>Contact</span></a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i><span>Blog</span></a></li>
+        </ul>
+      </div>
+
+      <!-- ─── Services Column ─── -->
+      <div class="ft-col" data-aos="fade-up" data-aos-delay="200">
+        <h4 class="ft-col-title">
+          <span class="ft-title-bar"></span>
+          Services
+        </h4>
+        <ul class="ft-links">
+          <li><a href="#"><i class="fas fa-code"></i><span>Web Development</span></a></li>
+          <li><a href="#"><i class="fab fa-react"></i><span>React &amp; Next.js Apps</span></a></li>
+          <li><a href="#"><i class="fab fa-wordpress"></i><span>WordPress Sites</span></a></li>
+          <li><a href="#"><i class="fas fa-bag-shopping"></i><span>E-Commerce Solutions</span></a></li>
+          <li><a href="#"><i class="fas fa-gauge-high"></i><span>Performance Optimization</span></a></li>
+          <li><a href="#"><i class="fas fa-mobile-screen"></i><span>Responsive Design</span></a></li>
+        </ul>
+      </div>
+
+      <!-- ─── Contact Column ─── -->
+      <div class="ft-col ft-col-contact" data-aos="fade-up" data-aos-delay="300">
+        <h4 class="ft-col-title">
+          <span class="ft-title-bar"></span>
+          Get In Touch
+        </h4>
+
+        <ul class="ft-contact-list">
+          <li class="ft-contact-item">
+            <div class="ft-contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="ft-contact-info">
+              <span class="ft-contact-label">Email</span>
+              <a href="mailto:ghulammustafa31072@gmail.com" class="ft-contact-value">ghulammustafa31072@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="ft-contact-item">
+            <div class="ft-contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="ft-contact-info">
+              <span class="ft-contact-label">Phone</span>
+              <a href="tel:+923001234567" class="ft-contact-value">+92 300 1234567</a>
+            </div>
+          </li>
+
+          <li class="ft-contact-item">
+            <div class="ft-contact-icon">
+              <i class="fas fa-location-dot"></i>
+            </div>
+            <div class="ft-contact-info">
+              <span class="ft-contact-label">Location</span>
+              <span class="ft-contact-value">Pakistan • Available Worldwide</span>
+            </div>
+          </li>
+
+          <li class="ft-contact-item">
+            <div class="ft-contact-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="ft-contact-info">
+              <span class="ft-contact-label">Response Time</span>
+              <span class="ft-contact-value">Within 2 hours</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+
+
+    <!-- ═══ DIVIDER ═══ -->
+    <div class="ft-divider">
+      <span class="ft-divider-line"></span>
+      <span class="ft-divider-diamond"></span>
+      <span class="ft-divider-line"></span>
+    </div>
+
+    <!-- ═══ BOTTOM BAR ═══ -->
+    <div class="ft-bottom">
+      <div class="ft-copyright">
+        <span class="ft-copy-text">
+          © <span id="ftYear">2026</span> 
+          <strong>Ghulam Mustafa</strong>. All rights reserved.
+        </span>
+      </div>
+
+      <ul class="ft-legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><span class="ft-legal-sep"></span></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><span class="ft-legal-sep"></span></li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+
+      <button class="ft-back-top" id="ftBackTop" aria-label="Back to top">
+        <span class="ft-back-top-icon">
+          <i class="fas fa-arrow-up"></i>
+        </span>
+        <span class="ft-back-top-text">Back to Top</span>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="ft-scroll-progress" id="ftScrollProgress"></div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
